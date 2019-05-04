@@ -18,3 +18,4 @@ If you mix a recipe for example, you put in how much juice you want to have at t
 * Maybe add short fills/premade juice to the DB as well?
 * Auto suggestions for recipes based on the stuff a user likes and mixes often, as well as based on their stash (“We see you’ve been mixing a lot of recipes including strawberry! Maybe you want to try THIS recipe”). You could also go a little extra step and only suggest recipes that the user can mix right away, based on their current stash
 * As a user suggested, an “aggressive” Pop-Up after a user entered their recipes for a mix, to make people think a little more about steeping time
+* Support for creating One-Shots of recipes and easily mixing them up, without having to use some "work-arounds" like on ELR
