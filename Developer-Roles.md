@@ -22,6 +22,8 @@ Developer Roles and Responsibilities are based on responses to RFC#4 and should 
 
 ### Javascript
 
+### Testing
+
 ### Deployment
 
 ## Community
