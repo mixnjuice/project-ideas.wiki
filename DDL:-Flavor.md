@@ -6,8 +6,6 @@ Assuming PostgreSQL for now.
 CREATE TABLE Flavor (
     id / uuid / ?               INT / VARCHAR(size of UUID) -- primary key
   , vendor_id / vendor_uuid / ? INT / VARCHAR(size of UUID) -- reference to vendor table (foreign key?)
-  , name                        VARCHAR(256) -- 64 or 128 might be enough
-  , description                 TEXT
   , specific_weight / density   NUMERIC -- unit is mg/ml(?)
   , suggested_percentage        NUMERIC -- as suggested by the vendor
   , image_url / uri / href      TEXT -- link to vendor image?  or to a copy on our side?
@@ -30,4 +28,4 @@ Open:
 * Naming
 * What did I miss?  What's too much?
 * Should we (A) define the name, description etc. to always be in (american) English or (B) keep it in the language as given by the vendor?
-* If we create a Flavor_i18n table, do we want to remove name & description from the Flavor table?
+* If we create a Flavor_i18n table, do we want to remove name & description from the Flavor table? [assuming yes]
