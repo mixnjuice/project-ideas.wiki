@@ -20,3 +20,5 @@ If you mix a recipe for example, you put in how much juice you want to have at t
 * As a user suggested, an “aggressive” Pop-Up after a user entered their recipes for a mix, to make people think a little more about steeping time
 * Support for creating One-Shots of recipes and easily mixing them up, without having to use some "work-arounds" like on ELR
 * "add a feature for "recipe packs" . . . so when you see a recipe you like - you can buy all the flavors for it with one click" - suggestion by OdieDoodah, as seen on the DIY Discord Server in #new-mixers
+* "need a feature where when you're looking at a recipe - you can see other recipes that usethe same flavors plus X more
+a way to get flavors that are useful for more than one recipe" - suggestion by OdieDoodah, as seen on the DIY Discord Server in #new-mixers
